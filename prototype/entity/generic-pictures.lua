@@ -1,4 +1,4 @@
-local shared = require("__quality-processing__.shared")
+local shared = require("shared")
 
 local graphics = {}
 
