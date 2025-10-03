@@ -1,0 +1,14 @@
+{
+	"name": "configurable-arc-furnace",
+	"version": "1.0.0",
+	"title": "Configurable Arc Furnace",
+	"author": "Schneefall",
+	"factorio_version": "2.0",
+	"dependencies": [
+		"base >= 2.0.60",
+		"?space-age >= 2.0.60"
+	],
+	"description": "A configurable arc furnace.",
+	"spoiling_required": false,
+	"space_travel_required": false
+}
